@@ -25,6 +25,18 @@ A lightweight, modular Manifest V3 extension providing a multi-row tab matrix, w
 
 ---
 
+## Fast Link Preview
+
+![Fast Link Preview Modal](docs/images/fast-link-preview.png)
+
+### In-Page Link Previews
+- **Instant Previews**: Hover over or click any link with `Shift` to preview the page without leaving your current tab.
+- **Configurable Trigger Modes**: Choose between Hold Shift, Toggle Shift, or Always on Hover.
+- **Viewport Profiles**: Choose between Compact, Medium, or Expanded preview sizes.
+- **Quick Action Bar**: Includes 1-click Clean URL Copy, Markdown Citation Copy, Fullscreen toggle, and Open in New Tab.
+
+---
+
 ## Modular Quality of Life Tools
 
 ![Modular Quality of Life Tools](docs/images/settings-tools.png)
@@ -32,7 +44,7 @@ A lightweight, modular Manifest V3 extension providing a multi-row tab matrix, w
 ### Included Tools
 - **Clean URL Auto-Stripper (`Alt+C`)**: Strips tracking parameters (`utm_*`, `fbclid`, `gclid`, `si`, `ref`, etc.) and canonicalizes marketplace URLs. Automatically cleans links on copy with configurable timestamp preservation.
 - **Auto-Decline Cookie Banners**: Automatically detects and rejects cookie consent popups across major consent platforms (OneTrust, Cookiebot, TrustArc, Klaro, and standard GDPR/CCPA dialogs).
-- **Fast Link Preview**: In-page link previews without leaving the active tab. Supports Hold Shift, Toggle Shift, and Hover trigger modes with Compact, Medium, or Expanded sizing.
+- **Fast Link Preview**: In-page link previews without leaving the active tab. Supports Hold Shift, Toggle Shift, and Hover trigger modes.
 - **AdBlocker**: Built-in native blocking for intrusive video ads, banners, and analytics tracking scripts.
 - **Highlight, Copy, and Translate Text from Image**: On-screen OCR lens to extract, copy, and translate text from any image or video frame.
 - **Video Speed and Audio Booster Controls**: Floating HUD on HTML5 videos with playback speed controls (0.5x to 4.0x), up to 300% audio gain booster, and Picture-in-Picture support.
@@ -83,8 +95,15 @@ npm run build
 
 ---
 
-## Installation
+## Installation & Chrome Extensions Page
 
-1. Navigate to `chrome://extensions` in your browser.
-2. Enable **Developer mode** via the top-right toggle.
-3. Click **Load unpacked** and select the `dist/` directory.
+To install or manage the extension locally in your browser:
+
+1. Open a new tab in Google Chrome and type the following address into your URL bar:
+   ```text
+   chrome://extensions
+   ```
+   *(Or click the three vertical dots menu in Chrome ➡️ Extensions ➡️ Manage Extensions).*
+2. Enable the **Developer mode** toggle in the top-right corner.
+3. Click the **Load unpacked** button in the top-left corner.
+4. Select the `dist/` directory inside this project folder.
