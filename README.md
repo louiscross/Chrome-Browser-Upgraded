@@ -4,45 +4,67 @@ A lightweight, modular Manifest V3 extension providing a multi-row tab matrix, w
 
 ---
 
-## Features & Shortcuts
+## Tab Hub & Window Management
+
+![Tab Hub Side Panel - Active Window](docs/images/sidepanel-active-tabs.png)
 
 ### Side Panel Tab Hub & Workspaces
 - **Toolbar Launch**: Click the extension icon on the toolbar to open the Side Panel.
 - **Shortcut**: `Alt+S` (configurable) or `Ctrl+Shift+S`.
-- **Layouts**: View tabs in multi-row cards, vertical lists, domain clusters, or grouped by window and application.
-- **Workspaces**: Save tab sessions per workspace (e.g. Work, Research, Personal) and restore them with one click.
-- **Tab Hibernation**: Discard background tabs to recover system RAM.
+- **Multi-Row Matrix Layouts**: View tabs in customizable multi-row cards, vertical lists, domain clusters, or grouped by window and application.
+- **Tab Hibernation**: Discard inactive background tabs to instantly free system memory.
+- **Workspaces**: Save tab sessions per workspace (e.g., Work, Research, Personal) and restore them with one click.
 - **Scratchpad Notes**: Local notes and web highlight capture with live word and character counters.
 
-### Spotlight Command Palette (`Ctrl+K` / `Cmd+K`)
-- **Tab Search**: Fuzzy search active tabs across all open windows and applications.
-- **Web Search & Navigation**: Quick search and direct URL suggestions.
-- **Actions**: Copy Clean URL, Copy Page as Markdown, Hibernate Inactive Tabs.
+![Tab Hub Side Panel - All Windows & Apps](docs/images/sidepanel-all-windows.png)
 
-### Fast Link Preview
-- **In-Page Previews**: Preview links without leaving the current tab using Hold Shift, Toggle Shift, or Hover mode.
-- **Size Profiles**: Choose between Compact, Medium, or Expanded viewports.
-- **Quick Actions**: Copy Clean URL, Copy Markdown Citation, or Open in New Tab.
+### Cross-Window Tab Clustering
+- View and manage tabs across multiple browser windows in a single unified side panel.
+- Focus specific windows directly or merge tabs across windows.
+- Quick search filters across all active tabs, windows, and apps simultaneously.
 
-### Auto-Decline Cookie Banners
-- Automatically detects and declines cookie consent dialogs across major consent management platforms (OneTrust, Cookiebot, TrustArc, Klaro, and standard GDPR/CCPA banners).
+---
 
-### Clean URL Auto-Stripper (`Alt+C`)
-- Removes tracking tokens (`utm_*`, `fbclid`, `gclid`, `si`, `ref`, etc.) and canonicalizes marketplace URLs.
-- Automatically strips tracking parameters upon copying links with configurable timestamp preservation.
+## Modular Quality of Life Tools
 
-### Video Speed and Audio Booster Controls
-- Floating overlay on HTML5 videos with playback speed controls (0.5x to 4.0x), up to 300% audio gain boost, and Picture-in-Picture support.
+![Modular Quality of Life Tools](docs/images/settings-tools.png)
 
-### Floating Selection Toolkit
-- Highlight text on any page for a contextual toolbar: Search Web (`Alt+G`), Copy Markdown Quote, Save Note to Scratchpad, and Copy Raw Text.
-- Individual buttons can be enabled or disabled in Settings.
+### Included Tools
+- **Clean URL Auto-Stripper (`Alt+C`)**: Strips tracking parameters (`utm_*`, `fbclid`, `gclid`, `si`, `ref`, etc.) and canonicalizes marketplace URLs. Automatically cleans links on copy with configurable timestamp preservation.
+- **Auto-Decline Cookie Banners**: Automatically detects and rejects cookie consent popups across major consent platforms (OneTrust, Cookiebot, TrustArc, Klaro, and standard GDPR/CCPA dialogs).
+- **Fast Link Preview**: In-page link previews without leaving the active tab. Supports Hold Shift, Toggle Shift, and Hover trigger modes with Compact, Medium, or Expanded sizing.
+- **AdBlocker**: Built-in native blocking for intrusive video ads, banners, and analytics tracking scripts.
+- **Highlight, Copy, and Translate Text from Image**: On-screen OCR lens to extract, copy, and translate text from any image or video frame.
+- **Video Speed and Audio Booster Controls**: Floating HUD on HTML5 videos with playback speed controls (0.5x to 4.0x), up to 300% audio gain booster, and Picture-in-Picture support.
+- **Floating Selection Toolkit**: Contextual toolbar on highlighted text with Web Search (`Alt+G`), Markdown Quote with citation link, direct save to Side Panel Notes, and Plain Text Copy.
+- **Zen Focus Mode**: Distraction blocker that dims algorithmic recommendation feeds on YouTube, Reddit, and X.
 
-### Appearance & Themes
+---
+
+## Appearance & Themes
+
+![Appearance and Theme Customization](docs/images/settings-theme.png)
+
+### Theme Profiles
 - **Midnight Dark**: High-contrast dark surface palette.
 - **Crisp Light**: Clean bright surface layout.
 - **OLED Black**: Pure black theme for OLED displays.
-- **Custom**: Configurable accent palette with selectable background surface tone (Dark, Light, or OLED).
+- **Custom Palette**: Configurable accent colors with selectable **Secondary Background Tone** (Dark Surface, Light Surface, or Pure Black).
+
+---
+
+## Keyboard Shortcuts & Hotkeys
+
+![Keyboard Shortcuts & Hotkeys](docs/images/settings-shortcuts.png)
+
+### Configurable Keybindings
+- **Command Palette Spotlight**: `Ctrl + [Key]` (Default: `K`) — Fuzzy search active tabs, bookmarks, and web navigation.
+- **Toggle Tab Hub Side Panel**: `Alt + [Key]` (Default: `S`) — Open or close the side panel tab manager.
+- **Copy Clean URL**: `Alt + [Key]` (Default: `C`) — Strip tracking parameters from active URL and copy to clipboard.
+- **Copy Page as Markdown Link**: `Alt + [Key]` (Default: `M`) — Copy active page as `[Title](Clean_URL)`.
+- **Search Highlighted Text on the Web**: `Alt + [Key]` (Default: `G`) — Highlight text on any page and trigger an instant web search.
+
+All shortcuts can be toggled on/off independently and mapped to any letter key (`A-Z`, `0-9`).
 
 ---
 
