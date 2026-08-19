@@ -1,0 +1,70 @@
+{
+  "manifest_version": 3,
+  "name": "Browser Upgraded",
+  "version": "1.0.0",
+  "description": "Spotlight Command Palette, Multi-Row Tab Matrix, Workspaces, Video Power Tools, Clean URLs & Productivity Suite",
+  "permissions": [
+    "tabs",
+    "tabGroups",
+    "sidePanel",
+    "storage",
+    "bookmarks",
+    "history",
+    "scripting",
+    "activeTab",
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "src/background/index.js"
+  },
+  "action": {
+    "default_title": "Browser Upgraded Side Panel"
+  },
+  "side_panel": {
+    "default_path": "src/sidepanel/index.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["src/content/index.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+  "commands": {
+    "_execute_side_panel": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+S",
+        "mac": "Command+Shift+S"
+      },
+      "description": "Open Side Panel Tab Hub"
+    },
+    "toggle_command_palette": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+K",
+        "mac": "Command+Shift+K"
+      },
+      "description": "Open Command Palette / Spotlight"
+    },
+    "clean_url_copy": {
+      "suggested_key": {
+        "default": "Alt+Shift+C",
+        "mac": "Alt+Shift+C"
+      },
+      "description": "Copy Clean URL (Strip Tracking Parameters)"
+    },
+    "search_selected_text": {
+      "suggested_key": {
+        "default": "Alt+Shift+G",
+        "mac": "Alt+Shift+G"
+      },
+      "description": "Search the Web for Selected Text"
+    },
+    "copy_markdown_link": {
+      "description": "Copy Page as Markdown Link [Title](URL)"
+    }
+  }
+}
