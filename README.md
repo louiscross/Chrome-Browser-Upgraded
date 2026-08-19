@@ -1,78 +1,68 @@
-# 🚀 Browser Upgraded
+# Browser Upgraded
 
-**Browser Upgraded** is a high-performance, modular Manifest V3 browser extension providing a modern browser overhaul, multi-row tab matrix, workspace manager, spotlight command palette, and comprehensive productivity suite.
-
----
-
-## ✨ Core Features & Hotkeys
-
-### 1. 🗂️ Side Panel Tab Hub & Workspaces
-* **1-Click Toolbar Launch**: Click the **Browser Upgraded** icon on your toolbar to open the Side Panel.
-* **Global Shortcut**: **`Alt+S`** (customizable letter) or **`Ctrl+Shift+S`**.
-* **Multi-Row & Matrix Layouts**: View tabs in customizable multi-row cards, vertical lists, domain clusters, or grouped by window/app.
-* **Workspaces & Sessions**: Snapshot tabs per project (*Research*, *Dev*, *Shopping*) and restore them with one click.
-* **RAM Optimizer & Tab Discarder**: Hibernate inactive background tabs to free up system memory.
-* **Scratchpad Notes**: Local notes and web highlight capture with live word/char counters.
-
-### 2. 🔍 Spotlight Command Palette (`Ctrl+K` / `Cmd+K`)
-* **Instant Tab Switcher**: Fuzzy search active tabs across all open windows and applications.
-* **Web Search & Direct Navigation**: Instant search and domain suggestions.
-* **Quick Actions**: *Copy Clean URL*, *Copy Page as Markdown*, *Hibernate Inactive Tabs*.
-
-### 3. 👁️ Fast Link Preview
-* **Preview Without Leaving Page**: Trigger previews using **Hold Shift**, **Toggle Shift**, or **Always on Hover**.
-* **Window Size Controls**: Choose between *Compact*, *Medium*, or *Expanded* default views.
-* **1-Click Actions**: Includes Clean URL copy, Markdown citation, and Open in New Tab.
-
-### 4. 🛡️ Auto-Decline Cookie Banners
-* **Universal Consent Buster**: Automatically detects and rejects cookie consent popups across major CMPs (OneTrust, Cookiebot, TrustArc, Klaro, GDPR/CCPA).
-
-### 5. 🔗 Clean URL Auto-Stripper (`Alt+C`)
-* **70+ Tracking Tokens Stripped**: Removes UTM tags, Facebook, TikTok, YouTube tracking, and canonicalizes Amazon product URLs.
-* **Automatic Copy Listener**: Strips tracking parameters on copy with optional timestamp preservation (`?t=1m30s`).
-
-### 6. 🎬 Video Speed and Audio Booster Controls
-* Floating HUD on HTML5 videos across the web:
-  - Playback speeds from **0.5x to 4.0x**.
-  - **300% Web Audio Gain Booster** for quiet streams.
-  - One-click Picture-in-Picture (PiP).
-
-### 7. 📝 Floating Selection Toolkit
-* Highlight text on any page for an instant contextual toolbar:
-  - **Search Web** (`Alt+G`).
-  - **Markdown Quote**: Formats text as a blockquote with page citation.
-  - **Save Note**: Direct save to Side Panel Scratchpad.
-  - **Copy**: Plain text copy.
-  - Fully customizable button toggles in Settings.
-
-### 8. 🎨 Appearance & Themes
-* **Midnight Dark**: Clean, high-contrast dark surface palette.
-* **Crisp Light**: Clean, bright layout palette.
-* **OLED Black**: Pure deep black for OLED displays.
-* **Custom**: Customizable primary accent palette with **Secondary Background Tone** (Dark Surface, Light Surface, or Pure Black).
+A lightweight, modular Manifest V3 extension providing a multi-row tab matrix, workspace manager, spotlight command palette, and browser productivity tools.
 
 ---
 
-## 🛠️ Development & Building
+## Features & Shortcuts
+
+### Side Panel Tab Hub & Workspaces
+- **Toolbar Launch**: Click the extension icon on the toolbar to open the Side Panel.
+- **Shortcut**: `Alt+S` (configurable) or `Ctrl+Shift+S`.
+- **Layouts**: View tabs in multi-row cards, vertical lists, domain clusters, or grouped by window and application.
+- **Workspaces**: Save tab sessions per workspace (e.g. Work, Research, Personal) and restore them with one click.
+- **Tab Hibernation**: Discard background tabs to recover system RAM.
+- **Scratchpad Notes**: Local notes and web highlight capture with live word and character counters.
+
+### Spotlight Command Palette (`Ctrl+K` / `Cmd+K`)
+- **Tab Search**: Fuzzy search active tabs across all open windows and applications.
+- **Web Search & Navigation**: Quick search and direct URL suggestions.
+- **Actions**: Copy Clean URL, Copy Page as Markdown, Hibernate Inactive Tabs.
+
+### Fast Link Preview
+- **In-Page Previews**: Preview links without leaving the current tab using Hold Shift, Toggle Shift, or Hover mode.
+- **Size Profiles**: Choose between Compact, Medium, or Expanded viewports.
+- **Quick Actions**: Copy Clean URL, Copy Markdown Citation, or Open in New Tab.
+
+### Auto-Decline Cookie Banners
+- Automatically detects and declines cookie consent dialogs across major consent management platforms (OneTrust, Cookiebot, TrustArc, Klaro, and standard GDPR/CCPA banners).
+
+### Clean URL Auto-Stripper (`Alt+C`)
+- Removes tracking tokens (`utm_*`, `fbclid`, `gclid`, `si`, `ref`, etc.) and canonicalizes marketplace URLs.
+- Automatically strips tracking parameters upon copying links with configurable timestamp preservation.
+
+### Video Speed and Audio Booster Controls
+- Floating overlay on HTML5 videos with playback speed controls (0.5x to 4.0x), up to 300% audio gain boost, and Picture-in-Picture support.
+
+### Floating Selection Toolkit
+- Highlight text on any page for a contextual toolbar: Search Web (`Alt+G`), Copy Markdown Quote, Save Note to Scratchpad, and Copy Raw Text.
+- Individual buttons can be enabled or disabled in Settings.
+
+### Appearance & Themes
+- **Midnight Dark**: High-contrast dark surface palette.
+- **Crisp Light**: Clean bright surface layout.
+- **OLED Black**: Pure black theme for OLED displays.
+- **Custom**: Configurable accent palette with selectable background surface tone (Dark, Light, or OLED).
+
+---
+
+## Development
 
 ```bash
 # Install dependencies
 npm install
 
-# Run test suite
+# Run unit tests
 npm test
 
-# Build production extension bundle
+# Build production bundle
 npm run build
 ```
 
 ---
 
-## 📦 Load into Chrome
+## Installation
 
-1. Navigate to:
-   ```text
-   chrome://extensions
-   ```
-2. Enable **Developer mode** (top right switch).
-3. Click **Load unpacked** and select the `dist/` folder.
+1. Navigate to `chrome://extensions` in your browser.
+2. Enable **Developer mode** via the top-right toggle.
+3. Click **Load unpacked** and select the `dist/` directory.
